@@ -6,8 +6,8 @@ import {
 import { PrismaService } from '../prisma/prisma.service.js';
 import { Prisma } from '../generated/prisma/client.js';
 import { JwtService } from '@nestjs/jwt';
-import { LoginDto } from '../dto/login.dto.js';
-import { RegisterDto } from '../dto/register.dto.js';
+import { LoginDto } from './dto/login.dto.js';
+import { RegisterDto } from './dto/register.dto.js';
 import * as bcrypt from 'bcrypt';
 import { JwtPayload } from './interfaces/jwt-payload.interface.js';
 
