@@ -30,14 +30,4 @@ export class AuthController {
   login(@Body() loginDto: LoginDto) {
     return this.authService.login(loginDto);
   }
-
-  // TEST AUTHENTICATED USER
-  @UseGuards(JwtAuthGuard)
-  @Get('me')
-  getCurrentUser(@CurrentUser() user: AuthenticatedUser) {
-    return {
-      message: 'User authenticated successfully',
-      data: user,
-    };
-  }
 }
