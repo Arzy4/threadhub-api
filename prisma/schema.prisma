@@ -8,7 +8,7 @@ datasource db {
 }
 
 model User {
-  id           String   @id @default(uuid())
+  id           String   @id @default(dbgenerated("generate_user_id()"))
   username     String
   email        String   @unique
   passwordHash String   @map("password_hash")
@@ -20,7 +20,7 @@ model User {
 }
 
 model Thread {
-  id        String   @id @default(uuid())
+  id        String   @id @default(dbgenerated("generate_thread_id()"))
   userId    String   @map("user_id")
   title     String
   content   String

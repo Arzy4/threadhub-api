@@ -3,4 +3,11 @@ export declare class AppController {
     private readonly appService;
     constructor(appService: AppService);
     getHello(): string;
+    checkDatabase(): Promise<{
+        message: string;
+        status: string;
+        database: string;
+        userCount: number;
+        timestamp: string;
+    }>;
 }
