@@ -29,7 +29,7 @@ export class AuthService {
     });
 
     if (existingUser) {
-      throw new BadRequestException('Email is laready registere');
+      throw new BadRequestException('Email is already registered');
     }
 
     // HASH PASSWORD
